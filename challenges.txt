@@ -1,0 +1,16 @@
+# Challenges for Webscraping
+These challenges vary in difficulty, but will give you practice.
+
+## DR
+URL: https://www.dr.dk/nyheder/
+Objective: Scrape all the articles from DR that has something to do with the upcoming local/municipal elections.
+OPTIONAL: As an added difficulty, keep track of which political parties are mentioned the most.
+
+## ADIDAS Shoes
+URL: https://www.adidas.co.uk/shoes
+Objective: Find the cheapest shoes, most expensive shoes, most discounted shoes, and the shoes with most color variations.
+
+## Reddit
+URL: https://www.reddit.com/
+Objective: Get the titles and links of the 150 most popular posts on Reddit (https://www.reddit.com/r/popular/).
+OPTIONAL: Login with your own profile (or create a profile), and get the titles and links of the first 100 recommended to you.
